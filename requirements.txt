@@ -1,0 +1,25 @@
+# Financial Document Analyzer Requirements
+# Python 3.8+
+
+# PDF Processing
+pdfplumber>=0.10.0
+
+# Text Processing & Chunking
+langchain-text-splitters>=0.1.0
+
+# Embeddings & Vector Search
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+
+# Keyword-based Retrieval
+rank-bm25>=0.2.2
+
+# LLM Integration
+langchain-ollama>=0.1.0
+
+# Deep Learning & Numerical Computing
+torch>=2.0.0
+numpy>=1.24.0
+
+# Utilities
+pathlib  # Built-in for Python 3.4+
